@@ -83,11 +83,19 @@ const config: Config = {
           4: "hsl(var(--chart-4))",
           5: "hsl(var(--chart-5))",
         },
+        // WattWise Design System
+        bg: "hsl(var(--bg))",
+        accent: "hsl(var(--accent))",
+        danger: "hsl(var(--danger))",
+        surface: "hsl(var(--surface))",
+        warning: "hsl(var(--warning))",
+        muted: "hsl(var(--muted))",
       },
       borderRadius: {
-        lg: "var(--radius)",
-        md: "calc(var(--radius) - 2px)",
-        sm: "calc(var(--radius) - 4px)",
+        lg: "12px",
+        md: "8px",
+        sm: "4px",
+        xl: "16px",
       },
       keyframes: {
         "accordion-down": {
@@ -102,6 +110,22 @@ const config: Config = {
       animation: {
         "accordion-down": "accordion-down 0.2s ease-out",
         "accordion-up": "accordion-up 0.2s ease-out",
+      },
+      spacing: {
+        lg: "24px",
+        md: "16px",
+        sm: "8px",
+        xl: "32px",
+        xs: "4px",
+      },
+      fontSize: {
+        display: ["2xl", "bold"],
+        heading: ["xl", "semibold"],
+        body: ["base", "normal"],
+        caption: ["sm", "medium"],
+      },
+      boxShadow: {
+        card: "0 4px 12px hsla(0, 0%, 0%, 0.08)",
       },
     },
   },
