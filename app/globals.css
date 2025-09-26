@@ -365,6 +365,36 @@
   }
 }
 
+/* WattWise Design System */
+:root {
+  --bg: hsl(210 25% 95%);
+  --accent: hsl(160 70% 45%);
+  --danger: hsl(0 80% 50%);
+  --primary: hsl(210 80% 50%);
+  --surface: hsl(210 25% 100%);
+  --warning: hsl(30 90% 50%);
+  --muted: hsl(210 10% 60%);
+}
+
+/* Custom slider styles */
+.slider::-webkit-slider-thumb {
+  appearance: none;
+  height: 20px;
+  width: 20px;
+  border-radius: 50%;
+  background: hsl(210 80% 50%);
+  cursor: pointer;
+}
+
+.slider::-moz-range-thumb {
+  height: 20px;
+  width: 20px;
+  border-radius: 50%;
+  background: hsl(210 80% 50%);
+  cursor: pointer;
+  border: none;
+}
+
 @layer components {
   /* Common button styles with valid Tailwind classes */
   .btn-primary {
