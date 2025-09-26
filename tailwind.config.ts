@@ -10,6 +10,15 @@ const config: Config = {
   theme: {
     extend: {
       colors: {
+        // WattWise Design System Colors
+        bg: "hsl(var(--bg))",
+        accent: "hsl(var(--accent))",
+        danger: "hsl(var(--danger))",
+        primary: "hsl(var(--primary))",
+        surface: "hsl(var(--surface))",
+        warning: "hsl(var(--warning))",
+
+        // Shadcn/ui compatibility
         background: "hsl(var(--background))",
         foreground: "hsl(var(--foreground))",
         card: {
@@ -23,47 +32,14 @@ const config: Config = {
         primary: {
           DEFAULT: "hsl(var(--primary))",
           foreground: "hsl(var(--primary-foreground))",
-          50: "hsl(var(--primary-50))",
-          100: "hsl(var(--primary-100))",
-          200: "hsl(var(--primary-200))",
-          300: "hsl(var(--primary-300))",
-          400: "hsl(var(--primary-400))",
-          500: "hsl(var(--primary-500))",
-          600: "hsl(var(--primary-600))",
-          700: "hsl(var(--primary-700))",
-          800: "hsl(var(--primary-800))",
-          900: "hsl(var(--primary-900))",
-          950: "hsl(var(--primary-950))",
         },
         secondary: {
           DEFAULT: "hsl(var(--secondary))",
           foreground: "hsl(var(--secondary-foreground))",
-          50: "hsl(var(--secondary-50))",
-          100: "hsl(var(--secondary-100))",
-          200: "hsl(var(--secondary-200))",
-          300: "hsl(var(--secondary-300))",
-          400: "hsl(var(--secondary-400))",
-          500: "hsl(var(--secondary-500))",
-          600: "hsl(var(--secondary-600))",
-          700: "hsl(var(--secondary-700))",
-          800: "hsl(var(--secondary-800))",
-          900: "hsl(var(--secondary-900))",
-          950: "hsl(var(--secondary-950))",
         },
         accent: {
           DEFAULT: "hsl(var(--accent))",
           foreground: "hsl(var(--accent-foreground))",
-          50: "hsl(var(--accent-50))",
-          100: "hsl(var(--accent-100))",
-          200: "hsl(var(--accent-200))",
-          300: "hsl(var(--accent-300))",
-          400: "hsl(var(--accent-400))",
-          500: "hsl(var(--accent-500))",
-          600: "hsl(var(--accent-600))",
-          700: "hsl(var(--accent-700))",
-          800: "hsl(var(--accent-800))",
-          900: "hsl(var(--accent-900))",
-          950: "hsl(var(--accent-950))",
         },
         muted: {
           DEFAULT: "hsl(var(--muted))",
@@ -85,9 +61,20 @@ const config: Config = {
         },
       },
       borderRadius: {
-        lg: "var(--radius)",
-        md: "calc(var(--radius) - 2px)",
-        sm: "calc(var(--radius) - 4px)",
+        xl: "16px",
+        lg: "12px",
+        md: "8px",
+        sm: "4px",
+      },
+      spacing: {
+        xs: "4px",
+        sm: "8px",
+        md: "16px",
+        lg: "24px",
+        xl: "32px",
+      },
+      boxShadow: {
+        card: "0 4px 12px hsla(0, 0%, 0%, 0.08)",
       },
       keyframes: {
         "accordion-down": {
